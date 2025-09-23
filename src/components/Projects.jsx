@@ -1,5 +1,8 @@
 import React from "react";
 import BudgetWise from "../../src/utils/image/budgetwiseapp.png";
+import netflixClone from "../../src/utils/image/netflixclone.png";
+import swiggyClone from "../../src/utils/image/swiggyclone.png";
+import youtubeClone from "../../src/utils/image/youtubeclone.png";
 
 const Projects = () => {
   const projects = [
@@ -20,6 +23,51 @@ const Projects = () => {
       ],
       liveLink: "https://www.budgetwiseapp.in/",
       githubLink: "https://github.com/dheeraj08mishra/budgetwise",
+    },
+
+    {
+      title: "Netflix Clone with Gpt suggestions",
+      description:
+        "A clone of the popular streaming platform, built with a focus on user experience and performance.",
+      image: netflixClone,
+      techStack: [
+        "React",
+        "Tailwind CSS",
+        "Firebase",
+        "Context API",
+        "OpenAI API",
+        "TMDB API",
+        "JWT",
+        "RESTful API",
+      ],
+      liveLink: "https://moviegpt-bd9ff.web.app/",
+      githubLink: "https://github.com/dheeraj08mishra/netflixGPT",
+    },
+    {
+      title: "Youtube Clone",
+      description:
+        "A clone of the popular streaming platform, built with a focus on user experience and performance.",
+      image: youtubeClone,
+      techStack: [
+        "React",
+        "Tailwind CSS",
+        "Firebase",
+        "Context API",
+        "YouTube Data API v3",
+        "JWT",
+        "RESTful API",
+      ],
+      liveLink: "https://video-app-4c078.web.app/",
+      githubLink: "https://github.com/dheeraj08mishra/youtube_clone_app",
+    },
+    {
+      title: "Swiggy Clone",
+      description:
+        "A clone of the popular food delivery platform, built with a focus on user experience and performance.",
+      image: swiggyClone,
+      techStack: ["React", "RESTful API"],
+      liveLink: "https://reactfoodapp-mu.vercel.app/",
+      githubLink: "https://github.com/dheeraj08mishra/react_food_app",
     },
   ];
 
